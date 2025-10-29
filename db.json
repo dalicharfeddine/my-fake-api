@@ -1,0 +1,64 @@
+{
+  "quiz": [
+    {
+      "id": 1,
+      "question": "Quelle est la capitale de la France ?",
+      "options": ["Paris", "Lyon", "Marseille", "Toulouse"],
+      "correctAnswer": "Paris"
+    },
+    {
+      "id": 2,
+      "question": "Quel est le plus grand océan du monde ?",
+      "options": ["Atlantique", "Pacifique", "Indien", "Arctique"],
+      "correctAnswer": "Pacifique"
+    },
+    {
+      "id": 3,
+      "question": "Quel élément chimique a pour symbole O ?",
+      "options": ["Or", "Oxygène", "Osmium", "Oxide"],
+      "correctAnswer": "Oxygène"
+    },
+    {
+      "id": 4,
+      "question": "Qui a peint la Joconde ?",
+      "options": ["Leonardo da Vinci", "Michel-Ange", "Raphaël", "Rembrandt"],
+      "correctAnswer": "Leonardo da Vinci"
+    },
+    {
+      "id": 5,
+      "question": "Quelle est la planète la plus proche du Soleil ?",
+      "options": ["Mercure", "Vénus", "Mars", "Jupiter"],
+      "correctAnswer": "Mercure"
+    },
+    {
+      "id": 6,
+      "question": "Quel est le symbole chimique de l’or ?",
+      "options": ["Au", "Ag", "Fe", "Pb"],
+      "correctAnswer": "Au"
+    },
+    {
+      "id": 7,
+      "question": "Combien de continents y a-t-il sur Terre ?",
+      "options": ["5", "6", "7", "8"],
+      "correctAnswer": "7"
+    },
+    {
+      "id": 8,
+      "question": "Quel pays a remporté la Coupe du Monde 2018 ?",
+      "options": ["Brésil", "France", "Allemagne", "Argentine"],
+      "correctAnswer": "France"
+    },
+    {
+      "id": 9,
+      "question": "Qui a écrit 'Les Misérables' ?",
+      "options": ["Victor Hugo", "Alexandre Dumas", "Émile Zola", "Jules Verne"],
+      "correctAnswer": "Victor Hugo"
+    },
+    {
+      "id": 10,
+      "question": "Quelle est la langue officielle du Brésil ?",
+      "options": ["Espagnol", "Portugais", "Français", "Anglais"],
+      "correctAnswer": "Portugais"
+    }
+  ]
+}
